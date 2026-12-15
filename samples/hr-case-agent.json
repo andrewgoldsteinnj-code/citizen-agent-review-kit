@@ -1,0 +1,25 @@
+{
+ "name": "HR case agent",
+ "builder": "Sample Builder E (people team)",
+ "purpose": "Reads case files and emails outcomes to employees",
+ "data": [
+  "regulated",
+  "personal"
+ ],
+ "inputs": [
+  "shared_documents",
+  "email"
+ ],
+ "actions": [
+  "send_external",
+  "write_internal"
+ ],
+ "trigger": "team",
+ "credentials": "shared_service_identity",
+ "approval_before_outward_actions": false,
+ "logging": true,
+ "owner_named": true,
+ "controls_in_place": [
+  "C-08"
+ ]
+}
