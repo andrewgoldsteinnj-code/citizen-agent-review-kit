@@ -1,0 +1,22 @@
+{
+ "name": "Public FAQ bot",
+ "builder": "Sample Builder D (support)",
+ "purpose": "Answers questions on the public help page from published articles",
+ "data": [
+  "public"
+ ],
+ "inputs": [
+  "customer_messages"
+ ],
+ "actions": [
+  "read_only"
+ ],
+ "trigger": "public",
+ "credentials": "own_service_identity",
+ "approval_before_outward_actions": false,
+ "logging": true,
+ "owner_named": true,
+ "controls_in_place": [
+  "C-08"
+ ]
+}

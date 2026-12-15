@@ -1,0 +1,22 @@
+{
+ "name": "Meeting notes summarizer",
+ "builder": "Sample Builder A (events team)",
+ "purpose": "Summarizes our own meeting notes for the team",
+ "data": [
+  "internal"
+ ],
+ "inputs": [
+  "none"
+ ],
+ "actions": [
+  "read_only"
+ ],
+ "trigger": "team",
+ "credentials": "own_service_identity",
+ "approval_before_outward_actions": false,
+ "logging": true,
+ "owner_named": true,
+ "controls_in_place": [
+  "C-08"
+ ]
+}

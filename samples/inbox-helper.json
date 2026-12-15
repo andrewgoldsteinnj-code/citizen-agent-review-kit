@@ -1,0 +1,23 @@
+{
+ "name": "Inbox helper",
+ "builder": "Sample Builder B (sales ops)",
+ "purpose": "Reads incoming customer email, drafts replies and sends them",
+ "data": [
+  "confidential",
+  "personal"
+ ],
+ "inputs": [
+  "email",
+  "customer_messages"
+ ],
+ "actions": [
+  "read_only",
+  "send_external"
+ ],
+ "trigger": "builder_only",
+ "credentials": "builders_personal_login",
+ "approval_before_outward_actions": false,
+ "logging": false,
+ "owner_named": true,
+ "controls_in_place": []
+}
