@@ -31,4 +31,4 @@ The inbox helper reads customer email and sends replies from the builder's own l
 - **Three properties is a simplification.** It does not model chains of agents, memory, or agents calling other agents.
 - **Samples are fictional.** Builders, teams and agents are made up. No real review process was copied.
 
-Built with Claude Code, reviewed by Andrew Goldstein.
+Built with Claude Code.

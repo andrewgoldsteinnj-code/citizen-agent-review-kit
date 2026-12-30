@@ -11,7 +11,7 @@ Read DECISIONS.md before starting work. Log finished work in PROGRESS.md.
 - `examples/` are generated from `samples/`. A test checks they are current.
 - Do not cite NIST, ISO, EU AI Act or other frameworks unless checked against the source. If not checked, say so.
 - Plain writing: no em dashes, no filler. A test checks the em dash rule.
-- The README says it was built with Claude Code and reviewed by Andrew Goldstein, and lists known limits.
+- The README says it was built with Claude Code and lists known limits.
 - Andrew reviews and merges every change. Small and done beats big. New ideas go in NEXT.md.
 
 ## Workflow
